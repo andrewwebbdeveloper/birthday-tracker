@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "birthday-tracker-5mRhKf",
+    "slug": "birthday-tracker-5mRhKf",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "birthday-tracker-5mrhkf",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.andrewwebbdeveloper.birthdaytracker5mRhKf"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.andrewwebbdeveloper.birthdaytracker5mRhKf"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "521899ff-c5b1-4236-8ac6-9665a28f4b73"
+      }
+    },
+    "owner": "andrewwebbdeveloper",
+    "updates": {
+      "url": "https://u.expo.dev/521899ff-c5b1-4236-8ac6-9665a28f4b73"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
